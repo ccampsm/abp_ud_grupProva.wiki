@@ -1,0 +1,1 @@
+Ací es posarà documentació del Sprint 2
